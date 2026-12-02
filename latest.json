@@ -1,11 +1,11 @@
 {
-  "version": "4.25.0",
-  "pub_date": "2026-11-26T20:46:46.7652470Z",
+  "notes": "Atualização automática do Red Light OS",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/sydtavares/red-light-os-updates/main/Red Light OS_4.25.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdzhRd3d2a1NCbDFjamo0ZVYyMjUxY0RZZ3VkcUJ3UGZ3OEpDSlR6UkVubExFb1JTME50K3NlUHdGZFU2YzFkSXJWUE9ObGJSSTRKdW9FM0Z6czJOclJjSkdqYTJFbFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzI2MDA0CWZpbGU6UmVkIExpZ2h0IE9TXzQuMjUuMF94NjQtc2V0dXAuZXhlCmszVlV4dGVIRlA3TGtoMnFWQzVCdmI4K1JpcndZK01hRWZONHhpMjladDhBS21DemJBZGhuRkVrZkZPT3dYVzRodXFPUEFscXdxMGpFczNQZVpza0FBPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdzhRd3d2a1NCbDBrVmVmbmhIQlY3Y0dwcWVOSDdxM3JQOXJJVXJIRm5RMUNmYUROSzQ0VlhWVzJKSjVwdUNZb2lYMDh6ZmlnMVRSOFIrS2dKNGxFbjhxeXIyKzNPRHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIyNzQ5CWZpbGU6UmVkIExpZ2h0IE9TXzQuMjYuMF94NjQtc2V0dXAuZXhlCmJ5Z3NEWVkxcHQ5Tm1NZ1V5L1dWd3cwK0xRQXV4VzhQMzBzaGdxM2pKa0E4amp4dzJNb1llK242UWRhZGk2Q0h0WnpzT2tzRFh3amFMbDJvQ1UyYURBPT0K",
+      "url": "https://raw.githubusercontent.com/sydtavares/red-light-os-updates/main/Red Light OS_4.26.0_x64-setup.exe"
     }
   },
-  "notes": "Atualização automática do Red Light OS"
+  "version": "4.26.0",
+  "pub_date": "2026-12-02T14:45:50.5680091Z"
 }
